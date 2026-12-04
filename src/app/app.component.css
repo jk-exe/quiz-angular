@@ -1,0 +1,51 @@
+/* app.component.css */
+
+.horizontal-list {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    background: #f9f9f9;
+  }
+  
+  .vertical-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    background: #f9f9f9;
+  }
+  
+  .box {
+    padding: 10px;
+    border: 1px solid #007bff;
+    background: #007bff;
+    color: white;
+    border-radius: 4px;
+    text-align: center;
+    cursor: grab;
+  }
+  
+  .cdk-drag-preview {
+    background: lightblue;
+    border: 1px solid blue;
+    border-radius: 4px;
+    padding: 10px;
+  }
+  .circle{
+    display: inline-flex;
+    height: 5vw;
+    width: 5vw;
+    border-radius: 100%;
+    border: 1px solid rgb(222, 204, 204);
+    text-align: center;vertical-align: middle;
+    transition: background-color 0.1s ease;
+  }
+  .show{
+    display: block;
+  }
+  .hide{
+    display: none;
+  }
